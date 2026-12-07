@@ -2,7 +2,7 @@
 
 This note matches the code in the repository. It separates what the service does from what a later version could do.
 
-Time spent: [fill in the actual hours]
+Time spent: 2 hrs
 
 ## Rule representation
 
